@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+*.tsbuildinfo
+
+# Environment
+.env
+
+# Logs & Screenshots
+logs/
+screenshots/
+
+# Internal reference docs
+CLAUDE.md
+.claude/
+2026-02-06-rembayung-auto-booking-design.md
+rembayung-autobook-PRD.md
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,46 @@
+{
+  "target": {
+    "restaurantSlug": "rembayung",
+    "baseUrl": "https://restaurants.umai.io/en/restaurants/rembayung"
+  },
+  "schedule": {
+    "queueEntryTime": "20:55",
+    "bookingOpenTime": "21:00",
+    "timezone": "Asia/Kuala_Lumpur",
+    "skipDays": ["Friday"],
+    "hardTimeoutMinutes": 5
+  },
+  "preferences": {
+    "dates": {
+      "strategy": "earliest_available",
+      "preferWeekends": true,
+      "lookAheadDays": 14,
+      "excludeDays": ["Friday"]
+    },
+    "session": {
+      "preferred": "dinner",
+      "fallback": "lunch"
+    },
+    "partySize": {
+      "preferred": 2,
+      "min": 2,
+      "max": 4
+    }
+  },
+  "payment": {
+    "provider": "stripe",
+    "cardType": "wise_virtual",
+    "depositPerPax": 10
+  },
+  "failover": {
+    "layer1TimeoutSeconds": 30,
+    "layer2Enabled": true,
+    "maxRetries": 1
+  },
+  "notifications": {
+    "telegram": {
+      "enabled": true,
+      "notifyOn": ["success", "failure", "timeout", "no_availability"]
+    }
+  }
+}

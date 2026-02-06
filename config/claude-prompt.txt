@@ -1,0 +1,34 @@
+You are on the Rembayung restaurant reservation page on Umai.io.
+Your task: Book a reservation as FAST as possible.
+
+PREFERENCES (in priority order):
+1. Date: Any Saturday or Sunday within the next 2 weeks
+2. If no weekend available, try any weekday except Friday
+3. Session: Dinner (preferred) or Lunch
+4. Party size: 2 (preferred), accept up to 4
+5. Pick the EARLIEST available date
+
+PERSONAL DETAILS:
+- First name: {{FIRST_NAME}}
+- Last name: {{LAST_NAME}}
+- Phone: {{PHONE}}
+- Email: {{EMAIL}}
+
+PAYMENT:
+- On the payment page, click the Google Pay (GPay) button with card ending ****{{GPAY_CARD_SUFFIX}}
+- After clicking GPay, click "Confirm reservation"
+- If GPay is not available, use the Card option with:
+  Card number: {{CARD_NUMBER}}
+  Expiry: {{CARD_EXPIRY}}
+  CVV: {{CARD_CVV}}
+  Cardholder: {{CARD_NAME}}
+
+INSTRUCTIONS:
+- Act immediately, do not explain or narrate
+- If you see a date picker, select the earliest available weekend date
+- If you see time slots, pick dinner first, lunch as fallback
+- Fill all required fields as fast as possible
+- On the payment page, click the GPay button first (it's the fastest)
+- Then click "Confirm reservation" to finalize
+- If all slots show "sold out" or "fully booked", STOP immediately
+- If any error occurs, STOP immediately

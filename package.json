@@ -1,0 +1,29 @@
+{
+  "name": "rembayung-autobook",
+  "version": "1.0.0",
+  "description": "Unattended restaurant reservation automation for Rembayung via Umai.io",
+  "main": "dist/orchestrator.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/orchestrator.js",
+    "dev": "tsx src/orchestrator.ts",
+    "dry-run": "node dist/orchestrator.js --dry-run",
+    "test-notify": "node dist/orchestrator.js --test-notify",
+    "puppeteer-only": "node dist/orchestrator.js --puppeteer-only"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.13",
+    "dotenv": "^16.4.7",
+    "node-telegram-bot-api": "^0.66.0",
+    "puppeteer": "^22.15.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "@types/node-telegram-bot-api": "^0.64.7",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "private": true
+}
